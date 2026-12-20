@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio profesional del equipo">
+  <title>CV Centralizado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/home.css">
+</head>
+<body class="home-page">
+  <div class="home-shell">
+    <header class="home-header">
+      <nav class="home-nav home-nav-left" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#equipo">El equipo</a>
+      </nav>
+      <a class="brand home-brand" href="/" aria-label="CV Centralizado">CV<span>Central</span></a>
+      <nav class="home-nav home-nav-right" aria-label="Acceso">
+        <a class="home-login" href="/login.html">Acceso</a>
+        <a class="home-cta-button" href="#equipo">VER PERFILES <span aria-hidden="true">→</span></a>
+      </nav>
+    </header>
+    <main>
+      <section class="home-hero" id="inicio">
+        <p class="home-eyebrow">PORTAFOLIO PROFESIONAL · PROYECTO FINAL</p>
+        <h1>Conoce al equipo<br><span>detrás de las ideas.</span></h1>
+        <p class="home-hero-copy">Dos perfiles, distintas fortalezas y una visión compartida: aprender, colaborar y construir soluciones.</p>
+      </section>
+      <section id="equipo" class="team-section">
+        <p class="home-eyebrow">NUESTRO EQUIPO</p>
+        <h2>Dos perfiles, una visión</h2>
+        <p class="team-intro">Conoce la experiencia y las fortalezas de quienes forman parte del equipo.</p>
+        <div id="profiles" class="team-grid" aria-live="polite"><p class="status">Cargando perfiles…</p></div>
+        <p id="home-error" class="notice" role="status" hidden></p>
+      </section>
+      <section class="home-bottom-cta">
+        <p class="home-open-badge">TRABAJO EN EQUIPO</p>
+        <h2>¿Listos para construir algo juntos?</h2>
+        <p>Conoce al equipo y descubre lo que podemos crear en colaboración.</p>
+        <a class="home-cta-button" href="/login.html">ACCESO DE INTEGRANTES <span aria-hidden="true">→</span></a>
+      </section>
+    </main>
+    <footer class="home-footer"><span>CV Centralizado</span><span>Proyecto académico · Programación Web</span></footer>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/home.js?v=2"></script>
+</body>
+</html>

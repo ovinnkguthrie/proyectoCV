@@ -176,7 +176,7 @@ Conceptos: infraestructura como código, contenedores, persistencia con volúmen
 
 ## 13. Datos de demostración (seed)
 
-`database/seeders/DatabaseSeeder.php` crea/actualiza 2 usuarios (`integrante1@cv.local`, `integrante2@cv.local`, clave demo `Demo-CV-2026!`), sus perfiles y registros de ejemplo. También elimina una cuenta demo obsoleta. Útil para pruebas locales; no debe usarse tal cual en producción.
+`database/seeders/DatabaseSeeder.php` crea/actualiza 2 usuarios (`integrante1@cv.local` / `124` y `integrante2@cv.local` / `125`), sus perfiles y registros de ejemplo. También elimina una cuenta demo obsoleta. Son credenciales temporales para pruebas locales; no deben usarse en producción.
 
 ## 14. Cómo explicarlo en un ramo de programación (guía de mapeo)
 

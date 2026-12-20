@@ -1,0 +1,24 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:80"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      APP_NAME: ${APP_NAME:-CV Centralizado}
+      APP_ENV: ${APP_ENV:-local}
+      APP_DEBUG: ${APP_DEBUG:-true}
+      APP_URL: ${APP_URL:-http://localhost:8000}
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /var/lib/cv/database.sqlite
+      JWT_TTL: ${JWT_TTL:-60}
+    volumes:
+      - sqlite_data:/var/lib/cv
+      - profile_photos:/var/www/html/storage/app/public
+    restart: unless-stopped
+
+volumes:
+  sqlite_data:
+  profile_photos:
